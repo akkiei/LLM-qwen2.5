@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Flask stuff
+instance/
+.webassets-cache
+.env
+.flaskenv
+
+# Databases
+*.db
+*.sqlite3
+
+# Static assets
+node_modules/
